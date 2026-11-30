@@ -1,6 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/tech-policy/2026/10/trump-mobile-doesnt-seem-to-have-fcc-authorization-for-phone-service-senator-says/",
     "https://arstechnica.com/cars/2026/10/feds-get-ready-to-rewrite-car-headlight-rules/",
     "https://arstechnica.com/tech-policy/2026/10/trump-administration-targets-microsoft-in-new-immigration-crackdown/",
     "https://arstechnica.com/space/2026/10/rocket-report-a-rare-falcon-9-scrub-is-it-just-about-vulcans-time-to-shine/",
@@ -499,14 +498,10 @@
     "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
     "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
     "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-    "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
+    "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+    "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/"
   ],
   "Science": [
-    "https://www.science.org/content/article/ai-edges-closer-solving-riemann-hypothesis-one-math-s-hardest-problems",
-    "https://www.science.org/content/article/openai-just-changed-math-forever-exactly-how-no-one-yet-knows",
-    "https://www.science.org/content/article/trump-takes-credit-new-golden-age-u-s-science",
-    "https://www.science.org/content/article/russian-ornithologist-sentenced-prison-anticorruption-donation",
-    "https://www.science.org/content/article/women-academics-feeling-devalued-can-be-fatal-career-blow",
     "https://www.science.org/content/article/honey-bees-inject-venom-two-stroke-stinger",
     "https://www.science.org/content/article/did-ai-or-human-write-paper-new-detector-decides-examining-its-ideas",
     "https://www.technologyreview.com/2026/10/13/1146382/the-download-open-models-trade-offs-geothermal-power/",
@@ -1001,7 +996,12 @@
     "https://www.nature.com/articles/d41586-026-03754-0",
     "https://www.nature.com/articles/d41586-026-03523-z",
     "https://www.nature.com/articles/d41586-026-03849-8",
-    "https://www.nature.com/articles/d41586-026-03894-3"
+    "https://www.nature.com/articles/d41586-026-03894-3",
+    "https://www.nature.com/articles/d41586-026-03882-7",
+    "https://www.nature.com/articles/d41586-026-03883-6",
+    "https://www.nature.com/articles/d41586-026-03889-0",
+    "https://www.nature.com/articles/d41586-026-03771-z",
+    "https://www.nature.com/articles/d41586-026-03904-4"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1304,10 +1304,10 @@
     "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
     "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
     "https://huggingface.co/blog/training-swarms",
-    "https://huggingface.co/blog/video-trainium3"
+    "https://huggingface.co/blog/video-trainium3",
+    "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
   ],
   "Military & Defense": [
-    "https://www.militarytimes.com/pentagon/2026/10/19/pentagon-bae-sign-deal-for-up-to-25000-precision-guided-munition-kits-a-year/",
     "https://www.militarytimes.com/news/your-military/2026/10/19/national-guard-member-expected-to-recover-from-southeast-dc-shooting/",
     "https://www.militarytimes.com/news/pentagon-congress/2026/10/19/academic-institutions-sever-foreign-research-ties-to-comply-with-pentagon-order/",
     "https://www.militarytimes.com/news/your-military/2026/10/19/airman-dies-from-rappelling-fall-before-navy-football-game/",
@@ -1806,6 +1806,7 @@
     "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
     "https://www.militarytimes.com/video/2026/11/27/a-race-for-lifesaving-battlefield-drones-defense-news-weekly-full-episode-11-24-26/",
     "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
-    "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry/"
+    "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry/",
+    "https://www.militarytimes.com/news/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/"
   ]
 }
