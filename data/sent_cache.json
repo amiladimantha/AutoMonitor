@@ -1,12 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/ai/2026/10/inside-amazons-robotic-arms-race-and-what-it-means-for-the-future-of-human-work/",
-    "https://arstechnica.com/gaming/2026/10/report-epic-games-goes-all-in-on-ai-for-disney-collaboration/",
-    "https://arstechnica.com/gaming/2026/10/after-a-10-year-redemption-arc-no-mans-sky-is-coming-to-the-iphone-and-ipad/",
-    "https://arstechnica.com/health/2026/10/who-report-on-russian-lab-worker-death-highlights-key-uncertainty/",
-    "https://arstechnica.com/tech-policy/2026/10/anthropics-claude-ai-submitted-false-murder-tip-to-philadelphia-police/",
-    "https://arstechnica.com/gadgets/2026/10/russia-was-not-ready-for-the-data-center-war-it-started-with-ukraine/",
-    "https://arstechnica.com/gaming/2026/10/long-lost-horror-gaming-cult-classic-p-t-gets-a-much-needed-pc-port/",
     "https://arstechnica.com/health/2026/10/39-year-old-unvaccinated-woman-becomes-6th-measles-death-in-pennsylvania/",
     "https://arstechnica.com/cars/2026/10/europe-shows-a-better-alternative-to-big-suvs-at-the-paris-auto-show/",
     "https://arstechnica.com/google/2026/10/google-wants-to-host-your-personal-vibe-coded-apps-in-the-play-store/",
@@ -499,15 +492,16 @@
     "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
     "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
     "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
-    "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/"
+    "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+    "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+    "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+    "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+    "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+    "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+    "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+    "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03206-9",
-    "https://www.nature.com/articles/d41586-026-03204-x",
-    "https://www.nature.com/articles/d41586-026-02645-8",
-    "https://www.nature.com/articles/d41586-026-03075-2",
-    "https://www.nature.com/articles/d41586-026-03219-4",
-    "https://www.nature.com/articles/d41586-026-03085-0",
     "https://www.nature.com/articles/d41586-026-03205-w",
     "https://www.nature.com/articles/d41586-026-03061-8",
     "https://www.nature.com/articles/s41586-026-11239-3",
@@ -1001,7 +995,13 @@
     "https://www.nature.com/articles/d41586-026-03514-0",
     "https://www.nature.com/articles/d41586-026-03891-6",
     "https://www.nature.com/articles/d41586-026-03887-2",
-    "https://www.nature.com/articles/d41586-026-03919-x"
+    "https://www.nature.com/articles/d41586-026-03919-x",
+    "https://www.nature.com/articles/d41586-026-03903-5",
+    "https://www.nature.com/articles/d41586-026-03524-y",
+    "https://www.nature.com/articles/d41586-026-03892-5",
+    "https://www.nature.com/articles/d41586-026-03881-8",
+    "https://www.nature.com/articles/d41586-026-03917-z",
+    "https://www.nature.com/articles/d41586-026-03927-x"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1311,20 +1311,10 @@
     "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
     "https://huggingface.co/blog/nvidia/autofa",
     "https://huggingface.co/blog/allenai/dr-tulu2",
-    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
   ],
   "Military & Defense": [
-    "https://www.militarytimes.com/veterans/2026/10/23/the-flight-nurses-of-the-pacific-who-saved-thousands-of-marines/",
-    "https://www.militarytimes.com/veterans/2026/10/23/tom-skerritt-air-force-veteran-and-top-gun-star-dies-at-93/",
-    "https://www.militarytimes.com/off-duty/military-culture/2026/10/23/a-super-rebrand-navy-mandates-dropping-artificial-intelligence/",
-    "https://www.militarytimes.com/veterans/2026/10/23/marine-sniper-veteran-visits-ukraine-to-meet-man-behind-2069-meter-shot/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/10/23/us-military-needs-urgent-revolutionary-institutional-change-to-prepare-for-modern-war-petraeus-says/",
-    "https://breakingdefense.com/2026/10/gdit-announces-amy-johnson-as-new-president/",
-    "https://breakingdefense.com/2026/10/space-force-reveals-first-6-operational-contracts-for-civil-reserve-support-in-space-monitoring/",
-    "https://breakingdefense.com/2026/10/kyiv-eyes-purchase-of-planned-iceye-nokia-sovereign-communication-sats/",
-    "https://breakingdefense.com/2026/10/qatari-barzan-unveils-aerial-drones-unmanned-surface-vessels-at-milipol-2026/",
-    "https://breakingdefense.com/2026/10/hd-hyundai-kiewit-unveil-plans-for-new-us-shipyard/",
-    "https://breakingdefense.com/2026/10/natilus-secures-air-force-contract-to-develop-blended-wing-body-aircraft/",
     "https://breakingdefense.com/2026/10/space-force-shifts-into-high-gear-on-cislunar-warfare-with-rfis-coming-soon/",
     "https://breakingdefense.com/2026/10/winning-the-information-war-through-ideas-and-perception/",
     "https://breakingdefense.com/2026/10/ability-to-strike-back-denmark-commits-to-long-range-missile-orders/",
@@ -1813,6 +1803,17 @@
     "https://breakingdefense.com/2026/12/military-neutral-switzerland-loosens-arms-export-regime/",
     "https://breakingdefense.com/2026/12/elbit-unveils-iron-hawk-drone-interceptor-for-mobile-forces-and-site-defense/",
     "https://breakingdefense.com/2026/12/leonardo-drs-raft-merger-targets-growing-demand-for-integrated-military-systems/",
-    "https://breakingdefense.com/2026/12/accelerating-modern-air-defense-for-the-armys-light-maneuver-forces/"
+    "https://breakingdefense.com/2026/12/accelerating-modern-air-defense-for-the-armys-light-maneuver-forces/",
+    "https://www.militarytimes.com/pentagon/2026/12/02/impossible-to-terminate-investigation-finds-pentagon-reluctant-to-cancel-private-housing-contracts/",
+    "https://www.militarytimes.com/news/your-military/2026/12/01/uss-colorado-completes-maintenance-at-hmas-stirling-paving-way-for-srf-west/",
+    "https://www.militarytimes.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
+    "https://www.militarytimes.com/veterans/military-history/2026/12/01/sir-michael-caine-british-film-icon-and-korean-war-veteran-dies-at-93/",
+    "https://www.militarytimes.com/news/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+    "https://breakingdefense.com/2026/12/another-pete-hegseth-impeachment-attempt-seems-likely-under-democrats/",
+    "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel/",
+    "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046/",
+    "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/",
+    "https://breakingdefense.com/2026/12/military-training-environments-are-spotty-at-best-creating-cognitive-burden-officials/",
+    "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/"
   ]
 }
