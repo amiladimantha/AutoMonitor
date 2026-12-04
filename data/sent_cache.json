@@ -1,10 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/gaming/2026/10/programming-is-hard-epic-games-leans-on-vibe-coding-for-its-new-launcher-app/",
-    "https://arstechnica.com/gadgets/2026/10/nato-may-redeploy-anti-drone-defenses-as-attacks-sink-more-black-sea-shipping/",
-    "https://arstechnica.com/space/2026/10/nasas-embattled-venus-missions-are-back-on-track-after-cancellation-threat/",
-    "https://arstechnica.com/tech-policy/2026/10/schools-libraries-plead-with-fcc-to-scrap-idea-of-killing-2b-broadband-program/",
-    "https://arstechnica.com/tech-policy/2026/10/georgia-man-sues-flock-sheriffs-office-over-alleged-alpr-fueled-retaliation/",
     "https://arstechnica.com/cars/2026/10/software-development-and-rules-stability-prototype-racing-in-2030/",
     "https://arstechnica.com/space/2026/10/rocket-lab-announces-another-delay-for-its-medium-lift-neutron-rocket/",
     "https://arstechnica.com/tech-policy/2026/10/ftc-probes-if-openai-anthropic-security-incidents-harmed-americans-report-says/",
@@ -499,14 +494,14 @@
     "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
     "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
     "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
-    "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
+    "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+    "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+    "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+    "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+    "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+    "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03308-4",
-    "https://www.nature.com/articles/d41586-026-03303-9",
-    "https://www.nature.com/articles/d41586-026-03338-y",
-    "https://www.science.org/content/article/how-scientists-domesticated-killer-bacterium",
-    "https://www.science.org/content/article/usda-scientists-get-reprieve-lab-closures-how-long",
     "https://www.science.org/content/article/bonanza-new-dates-rewrites-history-inca",
     "https://www.science.org/content/article/nsf-backs-choice-new-antarctic-contractor-despite-concerns-government-watchdog-and",
     "https://www.science.org/content/article/coral-can-heal-rapidly-bleaching-if-it-touches-clone",
@@ -1001,7 +996,12 @@
     "https://www.nature.com/articles/d41586-026-03915-1",
     "https://www.nature.com/articles/d41586-026-03902-6",
     "https://www.nature.com/articles/d41586-026-03893-4",
-    "https://www.nature.com/articles/d41586-026-03969-1"
+    "https://www.nature.com/articles/d41586-026-03969-1",
+    "https://www.nature.com/articles/s41586-026-11503-6",
+    "https://www.nature.com/articles/d41586-026-03959-3",
+    "https://www.nature.com/articles/d41586-026-02726-8",
+    "https://www.nature.com/articles/d41586-026-03759-9",
+    "https://www.nature.com/articles/d41586-026-03526-w"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1317,19 +1317,10 @@
     "https://huggingface.co/blog/qvac/visionpsy2-blog",
     "https://huggingface.co/blog/voice-code-bench",
     "https://huggingface.co/blog/agent-evals-on-the-hub",
-    "https://huggingface.co/blog/qwen4"
+    "https://huggingface.co/blog/qwen4",
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
   ],
   "Military & Defense": [
-    "https://www.militarytimes.com/news/2026/10/27/a-shipwreck-two-nazi-spies-and-the-boy-scout-who-noticed/",
-    "https://www.militarytimes.com/industry/2026/10/27/us-army-queries-industrys-ability-to-build-21000-infantry-squad-vehicles/",
-    "https://www.militarytimes.com/news/2026/10/27/navy-identifies-nas-pensacola-sailors-killed-in-car-crash/",
-    "https://www.militarytimes.com/news/2026/10/27/hitlers-eagles-nest-mountain-retreat-burned-down/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/10/27/congressmen-launch-bipartisan-military-range-test-facility-caucus/",
-    "https://www.militarytimes.com/industry/techwatch/2026/10/27/us-army-looks-to-high-flying-balloons-to-help-see-strike-along-front-lines-with-china/",
-    "https://www.militarytimes.com/news/your-military/2026/10/27/us-marine-indicted-over-suspected-murder-robbery-of-woman-in-okinawa/",
-    "https://breakingdefense.com/2026/10/defense-department-selects-poland-for-new-pac-3-maintenance-facility/",
-    "https://breakingdefense.com/2026/10/a-more-flexible-way-to-defend-maneuver-forces-from-drones-that-doesnt-tie-them-down/",
-    "https://breakingdefense.com/2026/10/whats-haunting-the-pentagon-this-halloween/",
     "https://breakingdefense.com/2026/10/another-michigan-auto-firm-enters-defense-industry-as-state-tries-to-revive-arsenal-of-democracy/",
     "https://breakingdefense.com/2026/10/dia-china-has-tripled-its-satellite-fleet-since-2018-as-expansion-continues/",
     "https://www.militarytimes.com/news/2026/10/28/military-childcare-staffing-shortages-leave-families-struggling-to-find-care/",
@@ -1819,6 +1810,16 @@
     "https://www.militarytimes.com/video/2026/12/03/troops-commanders-need-to-relearn-basic-navigation-to-prepare-for-drone-threats-2cr-top-says/",
     "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/",
     "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/",
-    "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults/"
+    "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults/",
+    "https://www.militarytimes.com/news/2026/12/04/second-judge-blocks-construction-of-arch-at-arlington-national-cemetery/",
+    "https://www.militarytimes.com/news/your-military/2026/12/04/americas-trust-in-its-military-at-8-year-low-survey-shows/",
+    "https://www.militarytimes.com/pentagon/2026/12/04/atheists-sue-pentagon-over-religious-affiliation-changes/",
+    "https://www.militarytimes.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show/",
+    "https://www.militarytimes.com/industry/techwatch/2026/12/04/exoskeleton-maker-edgerun-close-to-sales-to-ukraine-and-us-ceo-says/",
+    "https://www.militarytimes.com/pentagon/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
+    "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
+    "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec/",
+    "https://breakingdefense.com/2026/12/inside-the-changing-submarine-hunt-and-the-mh-60rs-expanding-mission/",
+    "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program/"
   ]
 }
