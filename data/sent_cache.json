@@ -1,6 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/gadgets/2026/10/plex-now-helps-sell-movie-theater-tickets/",
     "https://arstechnica.com/health/2026/10/hegseths-dubious-low-t-screening-may-flag-up-to-25-percent-of-the-army/",
     "https://arstechnica.com/security/2026/10/targeted-ads-delivered-0-click-exploits-to-install-mercenary-malware/",
     "https://arstechnica.com/cars/2026/10/porsche-previews-its-future-with-mission-s-supercar-concept/",
@@ -499,7 +498,8 @@
     "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
     "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
     "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-    "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
+    "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+    "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
   ],
   "Science": [
     "https://www.science.org/content/article/simons-observatory-takes-closer-look-infant-universe",
@@ -1321,12 +1321,6 @@
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/10/startup-biosphere-wins-pentagon-contract-to-scale-up-production-of-key-chemicals/",
-    "https://breakingdefense.com/2026/10/is-the-finnish-norwegian-call-with-putin-a-crack-in-nordic-resolve-or-the-start-of-a-new-path/",
-    "https://www.militarytimes.com/video/2026/10/28/cost-estimate-for-iran-war-rises-to-more-than-47-billion/",
-    "https://www.militarytimes.com/news/2026/10/28/premiums-for-tricare-young-adult-to-rise-by-an-average-11-in-2027/",
-    "https://breakingdefense.com/2026/10/counter-uas-solution-finds-and-classifies-targets-at-standoff-distance-with-autonomous-perception/",
-    "https://breakingdefense.com/2026/10/aukus-partners-test-autonomous-systems-as-europe-weighs-maritime-surveillance-needs/",
     "https://www.militarytimes.com/news/your-military/2026/10/28/us-navy-reports-highest-number-of-class-a-aviation-afloat-mishaps-in-10-years/",
     "https://www.militarytimes.com/news/your-military/2026/10/29/us-navy-wants-more-visible-role-for-drone-boats-as-one-deploys-for-the-first-time/",
     "https://breakingdefense.com/2026/10/giving-counter-uas-operators-75-km-of-advance-warning-throws-the-advantage-to-them/",
@@ -1820,6 +1814,12 @@
     "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
     "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/",
     "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing/",
-    "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/"
+    "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/",
+    "https://www.militarytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/",
+    "https://www.militarytimes.com/news/pentagon-congress/2026/12/05/what-to-know-about-fort-hood-shooter-nidal-hasans-execution/",
+    "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
+    "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+    "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
+    "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/"
   ]
 }
