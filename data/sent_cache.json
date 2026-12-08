@@ -502,14 +502,6 @@
     "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03339-x",
-    "https://www.nature.com/articles/d41586-026-03313-7",
-    "https://www.nature.com/articles/s41586-026-11290-0",
-    "https://www.nature.com/articles/d41586-026-03309-3",
-    "https://www.nature.com/articles/d41586-026-03328-0",
-    "https://www.nature.com/articles/d41586-026-02623-0",
-    "https://www.nature.com/articles/s41586-026-11293-x",
-    "https://www.nature.com/articles/d41586-026-03348-w",
     "https://www.nature.com/articles/d41586-026-03317-3",
     "https://www.nature.com/articles/d41586-026-03345-z",
     "https://www.science.org/content/article/lizard-s-great-escape-was-frozen-amber-99-million-years",
@@ -1001,7 +993,15 @@
     "https://www.nature.com/articles/d41586-026-03735-3",
     "https://www.nature.com/articles/d41586-026-03730-8",
     "https://www.nature.com/articles/d41586-026-03738-0",
-    "https://www.nature.com/articles/d41586-026-03733-5"
+    "https://www.nature.com/articles/d41586-026-03733-5",
+    "https://www.nature.com/articles/d41586-026-04008-9",
+    "https://www.nature.com/articles/d41586-026-04006-x",
+    "https://www.nature.com/articles/d41586-026-04007-w",
+    "https://www.nature.com/articles/d41586-026-04005-y",
+    "https://www.nature.com/articles/d41586-026-03965-5",
+    "https://www.nature.com/articles/d41586-026-03961-9",
+    "https://www.nature.com/articles/d41586-026-03618-7",
+    "https://www.nature.com/articles/s41586-026-11508-1"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1319,11 +1319,10 @@
     "https://huggingface.co/blog/agent-evals-on-the-hub",
     "https://huggingface.co/blog/qwen4",
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "https://huggingface.co/blog/harness-adapters-for-all"
+    "https://huggingface.co/blog/harness-adapters-for-all",
+    "https://huggingface.co/blog/ssh-post-quantum"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/10/new-uk-policy-requires-foreign-defense-contractors-to-invest-locally-for-all-50m-deals/",
-    "https://breakingdefense.com/2026/10/navy-flexes-new-acquisition-muscles-with-totes-269m-lsm-award-to-hanwha/",
     "https://breakingdefense.com/2026/10/pentagon-eyes-public-private-partnerships-to-help-fund-fortress-america-homeland-base-plan/",
     "https://breakingdefense.com/2026/10/qatars-domestic-weapons-turkeys-drone-arsenal-and-the-mecca-pacts-next-test/",
     "https://www.militarytimes.com/news/2026/10/30/low-altitude-air-force-one-halloween-flyover-rattles-dc-residents/",
@@ -1821,6 +1820,8 @@
     "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/",
     "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/",
     "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
-    "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/"
+    "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/",
+    "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
+    "https://breakingdefense.com/2026/12/building-space-power-together/"
   ]
 }
