@@ -502,9 +502,6 @@
     "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03353-z",
-    "https://www.nature.com/articles/d41586-026-03351-1",
-    "https://www.nature.com/articles/d41586-026-03354-y",
     "https://www.nature.com/articles/d41586-026-03352-0",
     "https://www.nature.com/articles/d41586-026-03062-7",
     "https://www.nature.com/articles/d41586-026-03310-w",
@@ -1001,7 +998,10 @@
     "https://www.nature.com/articles/d41586-026-03977-1",
     "https://www.nature.com/articles/s41586-026-11510-7",
     "https://www.nature.com/articles/d41586-026-04018-7",
-    "https://www.nature.com/articles/d41586-026-03970-8"
+    "https://www.nature.com/articles/d41586-026-03970-8",
+    "https://www.nature.com/articles/d41586-026-03962-8",
+    "https://www.nature.com/articles/d41586-026-04017-8",
+    "https://www.nature.com/articles/d41586-026-04027-6"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1324,9 +1324,6 @@
     "https://huggingface.co/blog/allenai/specter3"
   ],
   "Military & Defense": [
-    "https://www.militarytimes.com/news/your-military/2026/11/02/hegseth-announces-pathway-for-troops-to-become-military-chaplains/",
-    "https://www.militarytimes.com/news/your-military/2026/11/02/marine-corps-removes-extension-waivers-for-transgender-troops-fighting-to-remain-in-the-military/",
-    "https://www.militarytimes.com/news/2026/11/02/air-and-space-museum-to-unveil-modern-military-aviation-on-veterans-day/",
     "https://www.militarytimes.com/video/2026/11/02/national-air-and-space-museum-opens-modern-military-aviation-exhibit/",
     "https://breakingdefense.com/2026/11/industry-needs-more-consistent-demand-signal-to-scale-ugv-production-autonomy-consortium-exec/",
     "https://breakingdefense.com/2026/11/swedens-saab-launches-family-of-ai-agents-for-future-aircraft-projects/",
@@ -1823,6 +1820,9 @@
     "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
     "https://breakingdefense.com/2026/12/hanwha-announces-mou-with-safran-and-mbda-to-cooperate-on-long-range-precision-strike/",
     "https://breakingdefense.com/2026/12/swedens-defense-minister-on-avoiding-the-industrial-knife-fight-in-a-phone-booth/",
-    "https://breakingdefense.com/2026/12/a-chinese-space-weapons-mystery-plus-a-reagan-defense-forum-recap/"
+    "https://breakingdefense.com/2026/12/a-chinese-space-weapons-mystery-plus-a-reagan-defense-forum-recap/",
+    "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/",
+    "https://breakingdefense.com/2026/12/how-lockheed-is-approaching-the-growing-missile-and-missile-defense-market/",
+    "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
   ]
 }
