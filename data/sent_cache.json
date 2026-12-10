@@ -1,9 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/tech-policy/2026/10/tp-link-tries-to-appease-trump-admin-with-pledge-to-assemble-routers-in-us/",
-    "https://arstechnica.com/space/2026/10/does-anyone-actually-want-to-win-the-medium-lift-race-in-the-united-states/",
-    "https://arstechnica.com/gadgets/2026/10/ukraines-drone-rescue-of-wounded-soldier-puts-much-touted-idea-into-practice/",
-    "https://arstechnica.com/science/2026/10/quantum-error-correction-goes-well-beyond-breakeven/",
     "https://arstechnica.com/tech-policy/2026/10/meta-ordered-to-name-execs-who-approved-torrenting-for-ai-training/",
     "https://arstechnica.com/space/2026/10/spacex-and-tesla-into-a-single-company-has-a-lot-of-merit-musk-says/",
     "https://arstechnica.com/health/2026/10/cops-raid-office-of-rfk-jr-allies-planning-unethical-vaccine-trial-on-babies/",
@@ -499,19 +495,13 @@
     "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
     "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
     "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
-    "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/"
+    "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+    "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+    "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+    "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+    "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03161-5",
-    "https://www.nature.com/articles/d41586-026-03077-0",
-    "https://www.nature.com/articles/d41586-026-03065-4",
-    "https://www.nature.com/articles/d41586-026-03334-2",
-    "https://www.nature.com/articles/d41586-026-03282-x",
-    "https://www.nature.com/articles/d41586-026-03360-0",
-    "https://www.nature.com/articles/d41586-026-03063-6",
-    "https://www.nature.com/articles/d41586-026-03066-3",
-    "https://www.nature.com/articles/d41586-026-03285-8",
-    "https://www.nature.com/articles/d41586-026-03257-y",
     "https://www.nature.com/articles/d41586-026-03342-2",
     "https://www.nature.com/articles/d41586-026-03375-7",
     "https://www.nature.com/articles/d41586-026-03064-5",
@@ -1001,7 +991,17 @@
     "https://www.nature.com/articles/d41586-026-03698-5",
     "https://www.nature.com/articles/d41586-026-03460-x",
     "https://www.nature.com/articles/s41586-026-11364-z",
-    "https://www.nature.com/articles/s41586-026-11383-w"
+    "https://www.nature.com/articles/s41586-026-11383-w",
+    "https://www.nature.com/articles/d41586-026-03991-3",
+    "https://www.nature.com/articles/d41586-026-03758-w",
+    "https://www.nature.com/articles/d41586-026-04034-7",
+    "https://www.nature.com/articles/d41586-026-04041-8",
+    "https://www.nature.com/articles/d41586-026-03855-w",
+    "https://www.nature.com/articles/s41586-026-11471-x",
+    "https://www.nature.com/articles/d41586-026-04030-x",
+    "https://www.nature.com/articles/d41586-026-04042-7",
+    "https://www.nature.com/articles/s41586-026-11529-w",
+    "https://www.nature.com/articles/d41586-026-04049-0"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1324,15 +1324,14 @@
     "https://huggingface.co/blog/allenai/specter3",
     "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "https://huggingface.co/blog/recall-eval"
+    "https://huggingface.co/blog/recall-eval",
+    "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "https://huggingface.co/blog/qvac/transcribepsy2",
+    "https://huggingface.co/blog/phonon-15-languages",
+    "https://huggingface.co/blog/color-speech",
+    "https://huggingface.co/blog/evaleval-eu-ai-office"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/11/syria-weighs-joining-the-mecca-pact-foreign-minister-says/",
-    "https://www.militarytimes.com/news/your-military/2026/11/03/first-hh-60w-to-succeed-aging-hueys-arrives-at-joint-base-andrews/",
-    "https://breakingdefense.com/2026/11/snc-pulls-out-of-navy-trainer-jet-t45-ujts-leonardo-textron/",
-    "https://breakingdefense.com/2026/11/thales-subsidiary-lands-us-navy-contract-for-remote-mine-hunting-modules/",
-    "https://breakingdefense.com/2026/11/congresss-defense-advocates-take-big-hit-in-2026-midterm-elections/",
-    "https://breakingdefense.com/2026/11/uk-airshow-riat-permanently-relocates-from-fairford/",
     "https://breakingdefense.com/2026/11/leonardo-fincanteri-revamp-joint-venture-aiming-to-trim-frigate-build-time-by-18-months/",
     "https://breakingdefense.com/2026/11/israel-weapons-industry-expands-into-southeast-asia-with-thailands-deployment-of-counter-drone-system/",
     "https://www.militarytimes.com/news/pentagon-congress/2026/11/04/congressman-calls-for-tougher-pentagon-oversight-in-bid-for-committee-chair/",
@@ -1826,6 +1825,12 @@
     "https://breakingdefense.com/2026/12/how-the-armys-mv-75-tiltrotor-of-the-future-is-shaped-by-mosa/",
     "https://breakingdefense.com/2026/12/spacecom-reveals-project-pericles-its-orbital-warfighting-plan/",
     "https://breakingdefense.com/2026/12/officials-from-18-states-nominate-sites-for-new-us-base-competition/",
-    "https://breakingdefense.com/2026/12/peru-signs-deal-to-double-f-16-buy-totaling-24-jets/"
+    "https://breakingdefense.com/2026/12/peru-signs-deal-to-double-f-16-buy-totaling-24-jets/",
+    "https://www.militarytimes.com/news/your-military/2026/12/10/zelenskyy-not-sure-where-trump-stands-as-house-democrats-tease-fresh-ukraine-policy/",
+    "https://breakingdefense.com/2026/12/rheinmetall-unveils-mock-up-of-germanys-future-air-defense-missile-vehicle/",
+    "https://breakingdefense.com/2026/12/warren-grassley-re-up-push-for-oversight-of-retired-military-working-for-foreign-powers/",
+    "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/",
+    "https://breakingdefense.com/2026/12/super-intelligence-at-the-edge-starts-with-the-mission-not-the-model/",
+    "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis/"
   ]
 }
