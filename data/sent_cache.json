@@ -1,10 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/tech-policy/2026/10/meta-ordered-to-name-execs-who-approved-torrenting-for-ai-training/",
-    "https://arstechnica.com/space/2026/10/spacex-and-tesla-into-a-single-company-has-a-lot-of-merit-musk-says/",
-    "https://arstechnica.com/health/2026/10/cops-raid-office-of-rfk-jr-allies-planning-unethical-vaccine-trial-on-babies/",
-    "https://arstechnica.com/gaming/2026/10/report-microsofts-project-helix-planned-for-2028-at-1200-to-1800-price/",
-    "https://arstechnica.com/security/2026/10/php-maintainers-tell-web-devs-to-prepare-themselves-for-critical-security-patches/",
     "https://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-weekly-starship-launches-by-early-2027/",
     "https://arstechnica.com/ai/2026/10/the-15-billion-ad-powered-ai-startup-your-doctor-may-already-be-using/",
     "https://arstechnica.com/culture/2026/10/review-carrie-is-a-triumphant-remix-with-one-major-flaw/",
@@ -499,12 +494,14 @@
     "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
     "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
     "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-    "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
+    "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+    "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+    "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+    "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+    "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03342-2",
-    "https://www.nature.com/articles/d41586-026-03375-7",
-    "https://www.nature.com/articles/d41586-026-03064-5",
     "https://www.nature.com/articles/d41586-026-03319-1",
     "https://www.nature.com/articles/d41586-026-03357-9",
     "https://www.science.org/content/article/blood-test-looming-government-puts-41-million-clinical-trials-ward-alzheimer-s-disease",
@@ -1001,7 +998,10 @@
     "https://www.nature.com/articles/d41586-026-04030-x",
     "https://www.nature.com/articles/d41586-026-04042-7",
     "https://www.nature.com/articles/s41586-026-11529-w",
-    "https://www.nature.com/articles/d41586-026-04049-0"
+    "https://www.nature.com/articles/d41586-026-04049-0",
+    "https://www.nature.com/articles/d41586-026-03850-1",
+    "https://www.nature.com/articles/d41586-026-04063-2",
+    "https://www.nature.com/articles/d41586-026-04009-8"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1329,23 +1329,10 @@
     "https://huggingface.co/blog/qvac/transcribepsy2",
     "https://huggingface.co/blog/phonon-15-languages",
     "https://huggingface.co/blog/color-speech",
-    "https://huggingface.co/blog/evaleval-eu-ai-office"
+    "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/11/leonardo-fincanteri-revamp-joint-venture-aiming-to-trim-frigate-build-time-by-18-months/",
-    "https://breakingdefense.com/2026/11/israel-weapons-industry-expands-into-southeast-asia-with-thailands-deployment-of-counter-drone-system/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/04/congressman-calls-for-tougher-pentagon-oversight-in-bid-for-committee-chair/",
-    "https://www.militarytimes.com/news/your-military/2026/11/04/under-threat-of-air-strikes-us-looks-to-bolster-base-infrastructure-with-3d-printing/",
-    "https://www.militarytimes.com/news/your-military/2026/11/04/us-marine-dies-after-training-in-japan/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/04/the-reason-we-lost-is-the-war-vance-blames-midterm-gop-losses-iran-conflict/",
-    "https://www.militarytimes.com/video/2026/11/04/rise-of-the-defense-industry-innovators-defense-news-weekly-full-episode-11-3-26/",
-    "https://www.militarytimes.com/pentagon/2026/11/04/the-pentagon-needs-more-ammo-for-the-iran-war-small-communities-are-paying-the-price/",
-    "https://breakingdefense.com/2026/11/navy-appoints-rucker-as-new-pae-maritime-lead/",
-    "https://breakingdefense.com/2026/11/naval-group-unveils-new-drone-carrier-concept/",
-    "https://breakingdefense.com/2026/11/india-taps-two-domestic-shipbuilders-for-5-7b-corvette-program/",
-    "https://breakingdefense.com/2026/11/house-china-committee-pushes-air-force-on-think-tank-cuts/",
-    "https://breakingdefense.com/2026/11/shield-ai-cofounder-teases-snowball-of-x-bat-fighter-drone-announcements-in-europe/",
-    "https://www.militarytimes.com/news/2026/11/04/amid-iran-conflict-non-hostile-deaths-of-2-us-airmen-raise-overseas-toll-to-23/",
     "https://breakingdefense.com/2026/11/navy-unfairly-evaluated-saildrone-musv-proposal-court-finds/",
     "https://breakingdefense.com/2026/11/what-now-budget-fight-hegseth-impeachment-on-deck-for-defense-focused-lawmakers-after-midterms/",
     "https://www.militarytimes.com/news/2026/11/05/as-the-va-leans-on-automation-errors-in-veterans-claims-soar/",
@@ -1831,6 +1818,20 @@
     "https://breakingdefense.com/2026/12/warren-grassley-re-up-push-for-oversight-of-retired-military-working-for-foreign-powers/",
     "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/",
     "https://breakingdefense.com/2026/12/super-intelligence-at-the-edge-starts-with-the-mission-not-the-model/",
-    "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis/"
+    "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis/",
+    "https://www.militarytimes.com/news/your-military/2026/12/10/pentagon-has-no-way-to-measure-whether-2-57b-border-mission-works-gao-says/",
+    "https://www.militarytimes.com/pay-benefits/2026/12/10/troops-will-get-an-average-2-3-boost-in-their-2027-housing-allowance/",
+    "https://www.militarytimes.com/news/pentagon-congress/2026/12/10/lawmakers-move-to-ban-transgender-athletes-at-dod-schools/",
+    "https://www.militarytimes.com/news/your-military/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
+    "https://www.militarytimes.com/news/your-military/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+    "https://www.militarytimes.com/news/your-military/2026/12/10/lack-of-guidance-on-training-model-spurs-confusion-among-airmen-report-finds/",
+    "https://www.militarytimes.com/news/your-military/2026/12/10/how-3d-printing-can-keep-the-navys-oldest-subs-at-sea/",
+    "https://breakingdefense.com/2026/12/northcom-nominee-grilled-over-handling-of-attacks-on-us-forces-in-middle-east/",
+    "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
+    "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/",
+    "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney/",
+    "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/",
+    "https://breakingdefense.com/2026/12/the-us-navy-has-a-shipbuilding-problem-heres-how-to-start-fixing-it/",
+    "https://breakingdefense.com/2026/12/dia-director-says-china-making-deliberate-effort-to-expand-electronic-warfare-into-joint-ops/"
   ]
 }
