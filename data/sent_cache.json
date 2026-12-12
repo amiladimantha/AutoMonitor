@@ -1,7 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/cars/2026/10/forget-malaise-2-0-gm-says-its-still-all-in-on-evs-and-autonomy/",
-    "https://arstechnica.com/information-technology/2026/10/300-tor-exit-nodes-hijacked-to-intercept-ssh-traffic-and-retrieve-plaintext-email/",
     "https://arstechnica.com/science/2026/10/un-accepts-the-obvious-were-not-going-to-avoid-a-1-5o-c-warming/",
     "https://arstechnica.com/tech-policy/2026/10/meta-whines-new-mexico-is-impossible-to-please-after-historic-25-billion-fine/",
     "https://arstechnica.com/health/2026/10/unethical-vaccine-trial-on-babies-backed-by-rfk-jr-is-formally-canceled/",
@@ -499,10 +497,11 @@
     "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
     "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
     "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
-    "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+    "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+    "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+    "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
   ],
   "Science": [
-    "https://www.science.org/content/article/could-your-chatbot-tip-scientific-rival-it-s-possible-researchers-say",
     "https://www.science.org/content/article/biologist-david-sabatini-wins-6-million-defamation-lawsuit",
     "https://www.technologyreview.com/2026/10/21/1147573/the-download-introducing-impossible-issue/",
     "https://www.technologyreview.com/2026/10/21/1146053/editor-letter-we-can-do-impossible-things/",
@@ -1001,7 +1000,8 @@
     "https://www.nature.com/articles/d41586-026-03914-2",
     "https://www.nature.com/articles/d41586-026-03530-0",
     "https://www.nature.com/articles/d41586-026-04061-4",
-    "https://www.nature.com/articles/d41586-026-03691-y"
+    "https://www.nature.com/articles/d41586-026-03691-y",
+    "https://www.nature.com/articles/d41586-026-04068-x"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1335,10 +1335,6 @@
     "https://huggingface.co/blog/hf-s3ream"
   ],
   "Military & Defense": [
-    "https://www.militarytimes.com/industry/techwatch/2026/11/06/russia-using-own-version-of-starlink-for-military-comms-over-ukraine-kyiv-says/",
-    "https://www.militarytimes.com/news/your-military/2026/11/06/us-european-command-launches-vigilance-campaign-as-hybrid-threats-mount/",
-    "https://www.militarytimes.com/news/2026/11/06/us-air-force-eyes-reviving-wwii-air-bases-in-the-pacific/",
-    "https://www.militarytimes.com/news/2026/11/06/judge-stops-construction-of-arch-at-arlington-national-cemetery-as-key-committee-votes-to-approve/",
     "https://breakingdefense.com/2026/11/europes-airpower-future-is-taking-shape-but-not-as-originally-planned/",
     "https://breakingdefense.com/2026/11/cut-to-us-aid-would-impact-israeli-acquisition-timelines-spending-analysts/",
     "https://breakingdefense.com/2026/11/saudi-arabia-inks-first-defense-cooperation-agreement-with-syrias-new-leadership/",
@@ -1834,6 +1830,10 @@
     "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
     "https://breakingdefense.com/2026/12/the-armys-wheeled-fleet-needs-congresss-help/",
     "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network/",
-    "https://breakingdefense.com/2026/12/from-factory-floor-to-front-line-super-intelligence-scales-when-its-trusted-and-secure/"
+    "https://breakingdefense.com/2026/12/from-factory-floor-to-front-line-super-intelligence-scales-when-its-trusted-and-secure/",
+    "https://www.militarytimes.com/news/your-military/2026/12/12/former-navy-quarterback-blake-horvaths-journey-from-field-to-flight-school/",
+    "https://www.militarytimes.com/news/your-military/2026/12/12/navy-football-builds-foundation-for-future-service-former-midshipmen-say/",
+    "https://www.militarytimes.com/news/pentagon-congress/2026/12/11/senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump/",
+    "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/"
   ]
 }
