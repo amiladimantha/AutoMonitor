@@ -1,6 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/science/2026/10/un-accepts-the-obvious-were-not-going-to-avoid-a-1-5o-c-warming/",
     "https://arstechnica.com/tech-policy/2026/10/meta-whines-new-mexico-is-impossible-to-please-after-historic-25-billion-fine/",
     "https://arstechnica.com/health/2026/10/unethical-vaccine-trial-on-babies-backed-by-rfk-jr-is-formally-canceled/",
     "https://arstechnica.com/gaming/2026/10/this-emulator-reimagines-nintendos-virtual-boy-with-a-full-color-display/",
@@ -499,7 +498,8 @@
     "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
     "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
     "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-    "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
+    "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+    "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
   ],
   "Science": [
     "https://www.science.org/content/article/biologist-david-sabatini-wins-6-million-defamation-lawsuit",
@@ -1335,7 +1335,6 @@
     "https://huggingface.co/blog/hf-s3ream"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/11/key-space-force-satellites-cant-talk-to-each-other-likely-requiring-1b-solution-sources/",
     "https://breakingdefense.com/2026/11/europe-nears-decision-on-competing-hypersonic-interceptor-programs/",
     "https://www.militarytimes.com/news/your-military/2026/11/06/us-army-feeds-culinary-soldiers-new-job-title/",
     "https://www.militarytimes.com/news/2026/11/06/october-surge-in-hiring-lowers-veterans-unemployment-to-2-7/",
@@ -1834,6 +1833,7 @@
     "https://www.militarytimes.com/news/your-military/2026/12/12/army-beats-navy-27-24-in-127th-clash/",
     "https://www.militarytimes.com/news/your-military/2026/12/12/us-naval-academys-goat-mascot-began-with-a-taxidermied-pet/",
     "https://www.militarytimes.com/news/your-military/2026/12/12/fisticuffs-and-fury-the-cancellation-and-resurrection-of-the-army-navy-rivalry/",
-    "https://www.militarytimes.com/news/your-military/2026/12/12/zac-brown-band-to-honor-military-at-army-navy-game-halftime-show/"
+    "https://www.militarytimes.com/news/your-military/2026/12/12/zac-brown-band-to-honor-military-at-army-navy-game-halftime-show/",
+    "https://www.militarytimes.com/veterans/military-history/2026/12/13/how-the-army-navy-game-and-the-house-that-ruth-built-helped-depression-era-america/"
   ]
 }
