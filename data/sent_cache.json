@@ -1,6 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/tech-policy/2026/10/knicks-sent-employees-fake-offer-of-championship-rings-in-phishing-test-report/",
     "https://arstechnica.com/gaming/2026/10/everybody-panic-a-valve-developer-said-hlx-in-public/",
     "https://arstechnica.com/tech-policy/2026/10/pentagon-memo-on-prediction-markets-says-insider-bets-put-troops-lives-at-risk/",
     "https://arstechnica.com/gadgets/2026/10/updated-google-privacy-policy-says-your-gmail-might-be-used-for-advertising/",
@@ -499,15 +498,10 @@
     "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
     "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
     "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-    "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/"
+    "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+    "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-02582-6",
-    "https://www.nature.com/articles/s41586-026-11303-y",
-    "https://www.nature.com/articles/d41586-026-03418-z",
-    "https://www.nature.com/articles/d41586-026-03383-7",
-    "https://www.nature.com/articles/s41586-026-11328-3",
-    "https://www.nature.com/articles/d41586-026-03393-5",
     "https://www.nature.com/articles/d41586-026-03392-6",
     "https://www.nature.com/articles/d41586-026-03398-0",
     "https://www.nature.com/articles/d41586-026-03440-1",
@@ -1001,7 +995,13 @@
     "https://www.nature.com/articles/d41586-026-04040-9",
     "https://www.nature.com/articles/d41586-026-04036-5",
     "https://www.nature.com/articles/d41586-026-03979-z",
-    "https://www.nature.com/articles/d41586-026-04108-6"
+    "https://www.nature.com/articles/d41586-026-04108-6",
+    "https://www.nature.com/articles/s41586-026-11526-z",
+    "https://www.nature.com/articles/d41586-026-03982-4",
+    "https://www.nature.com/articles/d41586-026-04044-5",
+    "https://www.nature.com/articles/d41586-026-04032-9",
+    "https://www.nature.com/articles/d41586-026-04035-6",
+    "https://www.nature.com/articles/d41586-026-04052-5"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
