@@ -1,9 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/space/2026/10/nasa-updates-lander-plans-for-moon-landings-finally-solves-long-festering-orion-issue/",
-    "https://arstechnica.com/science/2026/10/a-1000-mile-cloud-on-mars-may-reveal-physics-never-seen-in-nature/",
-    "https://arstechnica.com/science/2026/10/ice-sheet-expansion-may-have-started-2000-years-go-but-we-canceled-that/",
-    "https://arstechnica.com/cars/2026/10/f1-in-texas-one-more-race-and-well-have-a-new-champion/",
     "https://arstechnica.com/cars/2026/10/tesla-wants-ai-and-software-to-be-its-next-profit-engine/",
     "https://arstechnica.com/gadgets/2026/10/from-impulse-purchase-to-pocket-studio-the-m-vave-fm-1/",
     "https://arstechnica.com/health/2026/10/whats-worse-than-having-eye-worms-having-eye-worms-with-babies/",
@@ -499,13 +495,13 @@
     "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
     "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
     "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-    "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
+    "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+    "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+    "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+    "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+    "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03394-4",
-    "https://www.nature.com/articles/d41586-026-03463-8",
-    "https://www.nature.com/articles/s41586-026-11302-z",
-    "https://www.nature.com/articles/d41586-026-03384-6",
     "https://www.nature.com/articles/d41586-026-03388-2",
     "https://www.nature.com/articles/d41586-026-03385-5",
     "https://www.nature.com/articles/d41586-026-03449-6",
@@ -1001,7 +997,11 @@
     "https://www.nature.com/articles/d41586-026-03690-z",
     "https://www.nature.com/articles/d41586-026-03936-w",
     "https://www.nature.com/articles/d41586-026-04072-1",
-    "https://www.nature.com/articles/d41586-026-04134-4"
+    "https://www.nature.com/articles/d41586-026-04134-4",
+    "https://www.nature.com/articles/d41586-026-03873-8",
+    "https://www.nature.com/articles/d41586-026-03975-3",
+    "https://www.nature.com/articles/d41586-026-03860-z",
+    "https://www.nature.com/articles/d41586-026-04116-6"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1340,12 +1340,10 @@
     "https://huggingface.co/blog/diffusersjs",
     "https://huggingface.co/blog/phonon-small",
     "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "https://huggingface.co/blog/tokenizers-v1-release"
+    "https://huggingface.co/blog/tokenizers-v1-release",
+    "https://huggingface.co/blog/smolswarm"
   ],
   "Military & Defense": [
-    "https://www.militarytimes.com/news/2026/11/11/libertys-beacon-shines-for-veterans/",
-    "https://www.militarytimes.com/veterans/2026/11/11/scouting-america-marks-veterans-day-with-new-merit-badge-on-military-service/",
-    "https://breakingdefense.com/2026/11/turkey-prepares-to-withdraw-from-base-in-iraq-in-shift-for-ankara-baghdad-relations-analysts/",
     "https://breakingdefense.com/2026/11/trust-the-super-intelligence-for-mission-critical-operations/",
     "https://breakingdefense.com/2026/11/ukraine-firm-fire-point-hopes-for-extension-of-starshield-coverage-beyond-ukraines-borders/",
     "https://breakingdefense.com/2026/11/when-networks-are-contested-paring-down-the-data-may-mean-better-logistics-at-the-edge/",
@@ -1842,6 +1840,9 @@
     "https://www.militarytimes.com/news/your-military/2026/12/16/air-force-officer-gets-first-conscientious-objector-discharge-amid-iran-war/",
     "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/lawmakers-pass-aviation-safety-bill-prompted-by-fatal-collision/",
     "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/congress-sends-sweeping-veterans-benefits-bill-to-trump-for-signature/",
-    "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment/"
+    "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment/",
+    "https://www.militarytimes.com/news/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/",
+    "https://www.militarytimes.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/",
+    "https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law/"
   ]
 }
