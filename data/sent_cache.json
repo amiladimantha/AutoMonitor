@@ -502,8 +502,6 @@
     "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03390-8",
-    "https://www.nature.com/articles/d41586-026-03403-6",
     "https://www.nature.com/articles/d41586-026-03394-4",
     "https://www.nature.com/articles/d41586-026-03463-8",
     "https://www.nature.com/articles/s41586-026-11302-z",
@@ -1001,7 +999,9 @@
     "https://www.nature.com/articles/d41586-026-03857-8",
     "https://www.nature.com/articles/d41586-026-04047-2",
     "https://www.nature.com/articles/d41586-026-03690-z",
-    "https://www.nature.com/articles/d41586-026-03936-w"
+    "https://www.nature.com/articles/d41586-026-03936-w",
+    "https://www.nature.com/articles/d41586-026-04072-1",
+    "https://www.nature.com/articles/d41586-026-04134-4"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1343,9 +1343,6 @@
     "https://huggingface.co/blog/tokenizers-v1-release"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/11/house-opts-to-stall-hegseth-impeachment-vote-sending-resolution-to-judiciary-committee/",
-    "https://breakingdefense.com/2026/11/israels-rafael-unveils-new-larger-cruise-missile-dubbed-super-ice/",
-    "https://www.militarytimes.com/industry/techwatch/2026/11/11/inside-warhounds-plan-to-engineer-a-better-military-working-dog/",
     "https://www.militarytimes.com/news/2026/11/11/libertys-beacon-shines-for-veterans/",
     "https://www.militarytimes.com/veterans/2026/11/11/scouting-america-marks-veterans-day-with-new-merit-badge-on-military-service/",
     "https://breakingdefense.com/2026/11/turkey-prepares-to-withdraw-from-base-in-iraq-in-shift-for-ankara-baghdad-relations-analysts/",
@@ -1842,6 +1839,9 @@
     "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm/",
     "https://www.militarytimes.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend/",
     "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
-    "https://www.militarytimes.com/news/your-military/2026/12/16/air-force-officer-gets-first-conscientious-objector-discharge-amid-iran-war/"
+    "https://www.militarytimes.com/news/your-military/2026/12/16/air-force-officer-gets-first-conscientious-objector-discharge-amid-iran-war/",
+    "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/lawmakers-pass-aviation-safety-bill-prompted-by-fatal-collision/",
+    "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/congress-sends-sweeping-veterans-benefits-bill-to-trump-for-signature/",
+    "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment/"
   ]
 }
