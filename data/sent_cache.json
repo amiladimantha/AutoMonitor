@@ -1,6 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/tech-policy/2026/10/highway-thieves-are-spoofing-gps-to-steal-millions-in-data-center-bound-cargo/",
     "https://arstechnica.com/gadgets/2026/10/some-iphone-duo-screens-are-already-failing/",
     "https://arstechnica.com/gadgets/2026/10/microsoft-offers-voluntary-buyouts-to-60000-employees/",
     "https://arstechnica.com/gadgets/2026/10/apple-iphone-duo-review-two-screens-two-experiences-two-thousand-dollars/",
@@ -499,16 +498,10 @@
     "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
     "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
     "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-    "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/"
+    "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+    "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03445-w",
-    "https://www.nature.com/articles/d41586-026-03325-3",
-    "https://www.nature.com/articles/d41586-026-03476-3",
-    "https://www.nature.com/articles/d41586-026-03391-7",
-    "https://www.nature.com/articles/d41586-026-03248-z",
-    "https://www.nature.com/articles/s41586-026-11348-z",
-    "https://www.nature.com/articles/s41586-026-11335-4",
     "https://www.nature.com/articles/d41586-026-03486-1",
     "https://www.nature.com/articles/d41586-026-03484-3",
     "https://www.nature.com/articles/d41586-026-03260-3",
@@ -1001,7 +994,14 @@
     "https://www.nature.com/articles/s41586-026-11536-x",
     "https://www.nature.com/articles/d41586-026-04132-6",
     "https://www.nature.com/articles/d41586-026-04158-w",
-    "https://www.nature.com/articles/d41586-026-04156-y"
+    "https://www.nature.com/articles/d41586-026-04156-y",
+    "https://www.nature.com/articles/d41586-026-04046-3",
+    "https://www.nature.com/articles/d41586-026-04091-y",
+    "https://www.nature.com/articles/d41586-026-03778-6",
+    "https://www.nature.com/articles/d41586-026-04094-9",
+    "https://www.nature.com/articles/d41586-026-04106-8",
+    "https://www.nature.com/articles/d41586-026-04144-2",
+    "https://www.nature.com/articles/d41586-026-04168-8"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1346,21 +1346,10 @@
     "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
     "https://huggingface.co/blog/mapping-evaluation-ecosystem",
     "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "https://huggingface.co/blog/qwen4-harness-adapters"
   ],
   "Military & Defense": [
-    "https://www.militarytimes.com/video/2026/11/12/hegseths-group-admonished-by-army-sentinel-at-tomb-of-the-unknown-soldier/",
-    "https://breakingdefense.com/2026/11/aukus-on-track-even-ahead-of-schedule-for-some-parts-admiral-says/",
-    "https://breakingdefense.com/2026/11/instead-of-stockpiling-small-attack-drones-army-looking-to-simply-buy-new-ones/",
-    "https://breakingdefense.com/2026/11/cry-drone-and-let-slip-the-fruit-flies-of-war/",
-    "https://breakingdefense.com/2026/11/nato-nations-have-a-missile-crisis-how-did-it-happen-and-can-it-be-fixed/",
-    "https://breakingdefense.com/2026/11/rethinking-the-pipeline-for-critical-defense-electronics/",
-    "https://www.militarytimes.com/news/your-military/2026/11/12/navy-unveils-special-warfare-themed-uniforms-for-upcoming-army-navy-game/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/12/democrats-push-to-remove-us-israel-tech-measure-from-defense-bill/",
-    "https://www.militarytimes.com/congress/2026/11/12/house-passes-bill-to-expand-benefits-for-combat-injured-veterans/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/12/pentagon-greenlit-permanent-presence-of-us-troops-in-poland-official-says/",
-    "https://www.militarytimes.com/veterans/2026/11/12/trump-claims-arch-at-arlington-national-cemetery-would-honor-military-personnel-veterans/",
-    "https://www.militarytimes.com/news/2026/11/12/house-passes-sweeping-veterans-benefits-bill-with-polarizing-tactic/",
     "https://www.militarytimes.com/global/europe/2026/11/12/putin-lets-europe-join-ukraine-peace-talks-as-kyiv-says-starshield-disrupted-again/",
     "https://breakingdefense.com/2026/11/hegseth-seeks-to-elevate-top-sof-civilian-to-service-secretary-equivalent/",
     "https://breakingdefense.com/2026/11/delivering-first-columbia-class-sub-in-2028-is-absolutely-achievable-sub-czar-says/",
@@ -1848,6 +1837,18 @@
     "https://www.militarytimes.com/news/your-military/2026/12/17/the-army-is-taking-its-new-helmets-high-and-tight/",
     "https://breakingdefense.com/2026/12/from-taurus-to-leopards-germany-splashes-22-billion-on-major-defense-programs/",
     "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing/",
-    "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/"
+    "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/",
+    "https://www.militarytimes.com/news/your-military/2026/12/18/uss-george-hw-bush-deployment-extended-for-third-time/",
+    "https://www.militarytimes.com/industry/techwatch/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
+    "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
+    "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+    "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
+    "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
+    "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+    "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/",
+    "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
+    "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
+    "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
+    "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/"
   ]
 }
