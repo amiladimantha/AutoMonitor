@@ -502,7 +502,6 @@
     "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03294-7",
     "https://www.nature.com/articles/d41586-026-03415-2",
     "https://www.nature.com/articles/d41586-026-03288-5",
     "https://www.nature.com/articles/d41586-026-03262-1",
@@ -1001,7 +1000,8 @@
     "https://www.nature.com/articles/d41586-026-04172-y",
     "https://www.nature.com/articles/d41586-026-04162-0",
     "https://www.nature.com/articles/d41586-026-04073-0",
-    "https://www.nature.com/articles/d41586-026-03912-4"
+    "https://www.nature.com/articles/d41586-026-03912-4",
+    "https://www.nature.com/articles/d41586-026-04164-y"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
