@@ -1,8 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/gadgets/2026/10/google-admits-ai-search-makes-less-money-but-its-fixing-that-with-more-ads/",
-    "https://arstechnica.com/gadgets/2026/10/reddit-will-require-you-to-log-in-eventually-ceo-confirms/",
-    "https://arstechnica.com/cars/2026/10/gm-to-pay-220-million-after-selling-customer-smart-driver-data/",
     "https://arstechnica.com/security/2026/10/hackers-steal-6-3-billion-from-binance-in-record-crypto-heist/",
     "https://arstechnica.com/cars/2026/10/2027-nissan-rogue-hybrid-drives-like-an-ev-but-theres-no-plug-involved/",
     "https://arstechnica.com/culture/2026/10/review-you-can-see-everything-blurs-the-view-of-elizabeth-holmes-deceit/",
@@ -499,15 +496,12 @@
     "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
     "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
     "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-    "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+    "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+    "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+    "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+    "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03387-3",
-    "https://www.nature.com/articles/s41586-026-11350-5",
-    "https://www.nature.com/articles/d41586-026-03506-0",
-    "https://www.nature.com/articles/d41586-026-03346-y",
-    "https://www.nature.com/articles/d41586-026-03509-x",
-    "https://www.nature.com/articles/d41586-026-03511-3",
     "https://www.nature.com/articles/d41586-026-02465-w",
     "https://www.nature.com/articles/d41586-026-03507-z",
     "https://www.nature.com/articles/d41586-026-03485-2",
@@ -1001,7 +995,13 @@
     "https://www.nature.com/articles/d41586-026-03729-1",
     "https://www.nature.com/articles/d41586-026-04184-8",
     "https://www.nature.com/articles/d41586-026-03980-6",
-    "https://www.nature.com/articles/d41586-026-04097-6"
+    "https://www.nature.com/articles/d41586-026-04097-6",
+    "https://www.nature.com/articles/d41586-026-04093-w",
+    "https://www.nature.com/articles/d41586-026-04157-x",
+    "https://www.nature.com/articles/d41586-026-04105-9",
+    "https://www.nature.com/articles/d41586-026-03858-7",
+    "https://www.nature.com/articles/d41586-026-04021-y",
+    "https://www.nature.com/articles/d41586-026-03321-7"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1352,7 +1352,6 @@
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   ],
   "Military & Defense": [
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/17/laneve-formally-nominated-for-army-chief-of-staff-role/",
     "https://www.militarytimes.com/news/your-military/2026/11/17/deployed-troops-continue-to-face-unnecessary-hurdles-while-voting/",
     "https://www.militarytimes.com/news/your-military/2026/11/17/lithuanian-president-says-us-troop-rotations-will-continue-beyond-latest-deployment/",
     "https://www.militarytimes.com/news/your-military/2026/11/17/she-reported-her-sexual-assault-the-marine-corps-kicked-her-out/",
@@ -1851,6 +1850,7 @@
     "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/",
     "https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space/",
     "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
-    "https://breakingdefense.com/2026/12/chinas-shadow-looms-over-the-indo-pacific-as-regional-defense-spending-surges-2026-in-review/"
+    "https://breakingdefense.com/2026/12/chinas-shadow-looms-over-the-indo-pacific-as-regional-defense-spending-surges-2026-in-review/",
+    "https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review/"
   ]
 }
