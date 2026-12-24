@@ -1,7 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/space/2026/10/analysts-find-looming-launch-crisis-is-more-severe-than-anticipated/",
-    "https://arstechnica.com/space/2026/10/think-you-can-save-the-hubble-space-telescope-nasa-wants-to-know/",
     "https://arstechnica.com/health/2026/10/flesh-eating-screwworms-are-feasting-on-pets-4-dogs-and-cat-attacked-this-week/",
     "https://arstechnica.com/culture/2026/10/oh-captain-our-captain-ars-staff-remembers-patrick-stewart/",
     "https://arstechnica.com/gadgets/2026/10/united-airlines-ceo-doubts-supersonic-airliner-from-boom-will-be-ready-by-2029/",
@@ -499,7 +497,9 @@
     "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
     "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
     "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-    "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+    "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+    "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
   ],
   "Science": [
     "https://www.nature.com/articles/d41586-026-03504-2",
@@ -1352,7 +1352,6 @@
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/11/russia-reportedly-wants-finland-to-leave-nato-as-part-of-ukraine-deal-history-geography-explain-why/",
     "https://breakingdefense.com/2026/11/a-new-air-force-stunt-plane-plus-a-shakeup-for-special-operations/",
     "https://breakingdefense.com/2026/11/nato-kicks-off-11-nation-starlift-satellite-launch-program/",
     "https://breakingdefense.com/2026/11/senate-docs-reveal-new-b94-nuclear-bomb-but-what-is-it/",
@@ -1851,6 +1850,7 @@
     "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/",
     "https://www.militarytimes.com/industry/techwatch/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
     "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/12/23/what-happens-to-troops-raises-without-a-defense-policy-bill/"
+    "https://www.militarytimes.com/news/pentagon-congress/2026/12/23/what-happens-to-troops-raises-without-a-defense-policy-bill/",
+    "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/"
   ]
 }
