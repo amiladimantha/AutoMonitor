@@ -1,7 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/health/2026/10/flesh-eating-screwworms-are-feasting-on-pets-4-dogs-and-cat-attacked-this-week/",
-    "https://arstechnica.com/culture/2026/10/oh-captain-our-captain-ars-staff-remembers-patrick-stewart/",
     "https://arstechnica.com/gadgets/2026/10/united-airlines-ceo-doubts-supersonic-airliner-from-boom-will-be-ready-by-2029/",
     "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
     "https://arstechnica.com/science/2026/10/seabirds-racing-home-over-the-ocean-can-get-jet-lagged/",
@@ -499,7 +497,9 @@
     "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
     "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
     "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-    "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
+    "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+    "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+    "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
   ],
   "Science": [
     "https://www.nature.com/articles/d41586-026-03504-2",
@@ -1352,18 +1352,6 @@
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/11/a-new-air-force-stunt-plane-plus-a-shakeup-for-special-operations/",
-    "https://breakingdefense.com/2026/11/nato-kicks-off-11-nation-starlift-satellite-launch-program/",
-    "https://breakingdefense.com/2026/11/senate-docs-reveal-new-b94-nuclear-bomb-but-what-is-it/",
-    "https://breakingdefense.com/2026/11/friend-or-foe-becomes-the-question-as-skies-fill-with-potential-adversaries/",
-    "https://www.militarytimes.com/video/2026/11/17/acting-navy-secretary-hung-cao-faces-transparency-questions-in-senate-confirmation-hearing/",
-    "https://www.militarytimes.com/news/your-military/2026/11/17/cao-addresses-navy-suicide-prevention-extended-deployments-and-uss-south-dakota-firings-during-hearing/",
-    "https://www.militarytimes.com/news/2026/11/17/hanwha-transforms-ship-into-floating-multi-rocket-launcher/",
-    "https://www.militarytimes.com/veterans/military-history/2026/11/17/battle-of-the-bulge-veteran-who-enlisted-at-15-dies-at-98/",
-    "https://www.militarytimes.com/veterans/2026/11/17/va-works-to-provide-stable-housing-for-homeless-veterans-as-overall-numbers-decline/",
-    "https://www.militarytimes.com/video/2026/11/17/watch-a-large-aerial-drone-evacuate-a-wounded-ukrainian-soldier-from-the-front-line/",
-    "https://www.militarytimes.com/veterans/2026/11/17/va-crackdown-on-fraud-results-in-dozens-of-arrests/",
-    "https://breakingdefense.com/2026/11/lawmakers-challenge-trumps-push-to-bring-steam-catapults-back-to-ford-class/",
     "https://breakingdefense.com/2026/11/iceye-makes-2b-bid-for-italian-rocket-firm-avio/",
     "https://breakingdefense.com/2026/11/army-kicks-off-manufacturing-rodeo-with-focus-on-small-drones/",
     "https://www.militarytimes.com/veterans/2026/11/18/va-should-improve-crisis-line-response-follow-up-watchdog-says/",
@@ -1851,6 +1839,18 @@
     "https://www.militarytimes.com/industry/techwatch/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
     "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
     "https://www.militarytimes.com/news/pentagon-congress/2026/12/23/what-happens-to-troops-raises-without-a-defense-policy-bill/",
-    "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/"
+    "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/",
+    "https://www.militarytimes.com/veterans/military-history/2026/12/24/washington-on-christmas-crossing-the-delaware-to-save-the-continental-army/",
+    "https://www.militarytimes.com/news/your-military/2026/12/24/marine-corps-air-force-embrace-holiday-spirit-donate-presents-to-remote-alaskan-cities/",
+    "https://www.militarytimes.com/veterans/military-history/2026/12/24/dancing-with-the-stars-at-the-hollywood-canteen/",
+    "https://www.militarytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+    "https://www.militarytimes.com/off-duty/military-culture/2026/12/24/5-strategy-games-that-make-great-christmas-gifts-this-season/",
+    "https://www.militarytimes.com/news/your-military/2026/12/24/a-christmas-mission-military-spouse-puts-a-bow-on-white-house-tradition/",
+    "https://www.militarytimes.com/veterans/2026/12/24/charity-strives-to-care-for-grievously-wounded-9-11-veterans-as-they-age/",
+    "https://www.militarytimes.com/veterans/2026/12/24/how-a-3-person-nonprofit-became-new-jerseys-first-responder-for-homelessness/",
+    "https://www.militarytimes.com/news/your-military/2026/12/24/military-sealift-command-set-to-deliver-124971-christmas-meals-to-deployed-sailors-and-marines/",
+    "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/",
+    "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/",
+    "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/"
   ]
 }
