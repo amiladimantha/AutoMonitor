@@ -1,11 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
-    "https://arstechnica.com/science/2026/10/seabirds-racing-home-over-the-ocean-can-get-jet-lagged/",
-    "https://arstechnica.com/science/2026/10/the-fda-wants-to-pull-its-approval-of-a-drug-its-not-so-easy/",
-    "https://arstechnica.com/science/2026/11/the-world-has-a-new-plan-to-save-nature-but-it-still-needs-the-money/",
-    "https://arstechnica.com/gadgets/2026/11/this-48-e-paper-display-can-be-whatever-you-want-it-to-be/",
-    "https://arstechnica.com/space/2026/11/at-home-in-space-opens-caps-air-and-space-museum-renovation/",
     "https://arstechnica.com/science/2026/11/research-roundup-6-cool-science-stories-we-almost-missed-7/",
     "https://arstechnica.com/health/2026/11/third-person-dies-of-bird-flu-since-virus-started-jumping-to-livestock/",
     "https://arstechnica.com/gaming/2026/11/googles-legend-of-zelda-easter-egg-transports-you-back-to-1998/",
@@ -499,14 +493,15 @@
     "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
     "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
     "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-    "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+    "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+    "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+    "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+    "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+    "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+    "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
   ],
   "Science": [
-    "https://www.nature.com/articles/d41586-026-03505-1",
-    "https://www.nature.com/articles/d41586-026-03170-4",
-    "https://www.nature.com/articles/d41586-026-03166-0",
-    "https://www.nature.com/articles/d41586-026-03413-4",
-    "https://www.nature.com/articles/d41586-026-03487-0",
     "https://www.nature.com/articles/d41586-026-03539-5",
     "https://www.nature.com/articles/d41586-026-03586-y",
     "https://www.nature.com/articles/d41586-026-03537-7",
@@ -1001,7 +996,12 @@
     "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
     "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
     "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-    "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
+    "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+    "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+    "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
+    "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
+    "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
   ],
   "AI & Machine Learning": [
     "https://huggingface.co/blog/evaleval/eval-costs-bottleneck",
@@ -1352,20 +1352,6 @@
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/11/the-pentagon-fails-another-audit-can-it-turn-things-around-by-2028/",
-    "https://breakingdefense.com/2026/11/from-mine-to-magnet-what-defense-buyers-need-to-verify-before-2027/",
-    "https://www.militarytimes.com/news/your-military/2026/11/18/us-surges-power-projection-to-westernmost-island-chain-as-russia-china-loom/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/18/what-ais-rebrand-to-super-intelligence-means-for-the-pentagon/",
-    "https://www.militarytimes.com/news/your-military/2026/11/18/us-navy-used-expired-munitions-during-iran-war-cao-says/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/18/watchdog-flags-fraud-failed-pentagon-audit-as-defense-priorities/",
-    "https://breakingdefense.com/2026/11/350-billion-reconciliation-bill-not-going-to-happen-hasc-chair/",
-    "https://breakingdefense.com/2026/11/a-1-1-trillion-pentagon-budget-sets-up-a-fight-on-capitol-hill/",
-    "https://breakingdefense.com/2026/11/navy-taps-one-star-admiral-to-advance-hypersonic-weapons-slcm-n-integration-at-crane/",
-    "https://breakingdefense.com/2026/11/making-super-intelligence-useful-when-connectivity-disappears-at-the-tactical-edge/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/19/hegseth-in-caracas-announces-us-venezuela-military-partnership-agreement/",
-    "https://www.militarytimes.com/news/your-military/2026/11/19/air-force-relieves-eglin-security-forces-squadron-commander/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/19/va-raised-oracles-contract-cap-to-27b-auditors-still-cant-verify-the-cost-of-the-rollout/",
-    "https://www.militarytimes.com/veterans/2026/11/19/if-we-save-one-veterans-life-its-worth-it-va-faces-questions-over-psychedelic-treatments/",
     "https://www.militarytimes.com/news/pentagon-congress/2026/11/19/ukraine-plans-to-double-drone-supplies-triple-deep-strikes/",
     "https://www.militarytimes.com/opinion/2026/11/19/japanese-nuclear-submarines-are-a-bad-idea-for-east-china-sea-security-for-now/",
     "https://breakingdefense.com/2026/11/the-real-world-missile-defense-lessons-from-ukraine-and-iran-and-how-they-matter-for-china/",
@@ -1851,6 +1837,20 @@
     "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
     "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
     "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
-    "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/"
+    "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+    "https://www.militarytimes.com/news/your-military/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
+    "https://www.militarytimes.com/veterans/2026/12/28/trump-signs-sweeping-veterans-legislation-into-law/",
+    "https://www.militarytimes.com/news/your-military/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
+    "https://www.militarytimes.com/pay-benefits/2026/12/28/troops-set-to-lose-military-special-pay-this-week/",
+    "https://www.militarytimes.com/video/2026/12/28/trump-officials-outline-cuba-strikes/",
+    "https://www.militarytimes.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/",
+    "https://www.militarytimes.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/",
+    "https://www.militarytimes.com/industry/techwatch/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/",
+    "https://www.militarytimes.com/pentagon/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
+    "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/",
+    "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
+    "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/",
+    "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/",
+    "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/"
   ]
 }
