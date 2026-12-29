@@ -1,6 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/science/2026/11/research-roundup-6-cool-science-stories-we-almost-missed-7/",
     "https://arstechnica.com/health/2026/11/third-person-dies-of-bird-flu-since-virus-started-jumping-to-livestock/",
     "https://arstechnica.com/gaming/2026/11/googles-legend-of-zelda-easter-egg-transports-you-back-to-1998/",
     "https://arstechnica.com/science/2026/11/most-of-our-measures-of-a-key-cognitive-process-dont-agree/",
@@ -499,7 +498,8 @@
     "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
     "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
     "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-    "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
+    "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+    "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
   ],
   "Science": [
     "https://www.nature.com/articles/d41586-026-03539-5",
@@ -1352,10 +1352,6 @@
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   ],
   "Military & Defense": [
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/19/ukraine-plans-to-double-drone-supplies-triple-deep-strikes/",
-    "https://www.militarytimes.com/opinion/2026/11/19/japanese-nuclear-submarines-are-a-bad-idea-for-east-china-sea-security-for-now/",
-    "https://breakingdefense.com/2026/11/the-real-world-missile-defense-lessons-from-ukraine-and-iran-and-how-they-matter-for-china/",
-    "https://breakingdefense.com/2026/11/warsaw-shoots-for-the-stars-mod-to-buy-new-sats-as-part-of-major-space-expansion-plans/",
     "https://breakingdefense.com/2026/11/cyclokinetics-wins-86-3-million-pentagon-contract-for-alternative-fuels/",
     "https://breakingdefense.com/2026/11/training-for-any-scenario-anywhere-in-the-world-starting-with-the-pacific-in-guam/",
     "https://www.militarytimes.com/opinion/2026/11/19/congress-you-can-declare-that-sexual-assault-has-no-place-in-the-military-heres-how/",
@@ -1851,6 +1847,10 @@
     "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
     "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/",
     "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/",
-    "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/"
+    "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/",
+    "https://www.militarytimes.com/news/pentagon-congress/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
+    "https://www.militarytimes.com/news/your-military/2026/12/28/air-force-gifts-airmen-extra-day-off-in-special-holiday-message/",
+    "https://www.militarytimes.com/news/pentagon-congress/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
+    "https://www.militarytimes.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/"
   ]
 }
