@@ -1,8 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/health/2026/11/third-person-dies-of-bird-flu-since-virus-started-jumping-to-livestock/",
-    "https://arstechnica.com/gaming/2026/11/googles-legend-of-zelda-easter-egg-transports-you-back-to-1998/",
-    "https://arstechnica.com/science/2026/11/most-of-our-measures-of-a-key-cognitive-process-dont-agree/",
     "https://arstechnica.com/apple/2026/11/apples-roaming-home-robot-may-do-facetime-switch-lights-on-and-yell-at-your-cat/",
     "https://arstechnica.com/ai/2026/11/claudes-new-rules-against-game-cloning-wont-stop-the-ai-copying-boom/",
     "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
@@ -499,7 +496,10 @@
     "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
     "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
     "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-    "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+    "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+    "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+    "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+    "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
   ],
   "Science": [
     "https://www.nature.com/articles/d41586-026-03537-7",
@@ -1352,13 +1352,6 @@
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/11/cyclokinetics-wins-86-3-million-pentagon-contract-for-alternative-fuels/",
-    "https://breakingdefense.com/2026/11/training-for-any-scenario-anywhere-in-the-world-starting-with-the-pacific-in-guam/",
-    "https://www.militarytimes.com/opinion/2026/11/19/congress-you-can-declare-that-sexual-assault-has-no-place-in-the-military-heres-how/",
-    "https://www.militarytimes.com/news/your-military/2026/11/19/us-missile-shortages-create-a-range-problem-report-shows/",
-    "https://www.militarytimes.com/news/your-military/2026/11/19/denmark-ratifies-trump-deal-over-greenland-hoping-to-end-conflict/",
-    "https://www.militarytimes.com/video/2026/11/19/new-tools-for-troops-to-gun-down-drones-defense-news-weekly-full-episode-11-17-26/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/19/oracle-leaders-did-not-influence-negotiations-on-overrun-va-contract-ceo-testifies/",
     "https://www.militarytimes.com/industry/techwatch/2026/11/19/pentagon-lacks-overarching-plan-for-munitions-production-watchdog-warns/",
     "https://www.militarytimes.com/off-duty/movies-video-games/2026/11/19/how-to-steal-a-fighter-jet-and-battle-tank-in-gta-6/",
     "https://www.militarytimes.com/news/your-military/2026/11/19/f-35c-completes-first-launch-and-recovery-trials-on-a-ford-class-carrier/",
@@ -1851,6 +1844,13 @@
     "https://www.militarytimes.com/news/pentagon-congress/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
     "https://www.militarytimes.com/news/your-military/2026/12/28/air-force-gifts-airmen-extra-day-off-in-special-holiday-message/",
     "https://www.militarytimes.com/news/pentagon-congress/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
-    "https://www.militarytimes.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/"
+    "https://www.militarytimes.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
+    "https://www.militarytimes.com/veterans/military-history/2026/12/29/cuban-missile-crisis-how-close-america-came-to-nuclear-war-with-russia/",
+    "https://www.militarytimes.com/news/2026/12/29/military-exchange-warns-of-new-email-scam/",
+    "https://www.militarytimes.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+    "https://www.militarytimes.com/video/2026/12/29/trump-signs-sweeping-veterans-legislation-into-law-2/",
+    "https://www.militarytimes.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
+    "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
+    "https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/"
   ]
 }
