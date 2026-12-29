@@ -1,6 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/apple/2026/11/apples-roaming-home-robot-may-do-facetime-switch-lights-on-and-yell-at-your-cat/",
     "https://arstechnica.com/ai/2026/11/claudes-new-rules-against-game-cloning-wont-stop-the-ai-copying-boom/",
     "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
     "https://arstechnica.com/cars/2026/11/f1-in-mexico-city-we-have-a-new-world-champion/",
@@ -499,7 +498,8 @@
     "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
     "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
     "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-    "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
+    "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+    "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
   ],
   "Science": [
     "https://www.nature.com/articles/d41586-026-03537-7",
@@ -1352,10 +1352,6 @@
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   ],
   "Military & Defense": [
-    "https://www.militarytimes.com/industry/techwatch/2026/11/19/pentagon-lacks-overarching-plan-for-munitions-production-watchdog-warns/",
-    "https://www.militarytimes.com/off-duty/movies-video-games/2026/11/19/how-to-steal-a-fighter-jet-and-battle-tank-in-gta-6/",
-    "https://www.militarytimes.com/news/your-military/2026/11/19/f-35c-completes-first-launch-and-recovery-trials-on-a-ford-class-carrier/",
-    "https://breakingdefense.com/2026/11/toti-pushes-new-foreign-built-shipyard-in-the-us-to-focus-on-frigates-large-surface-combatants/",
     "https://breakingdefense.com/2026/11/new-leadership-new-tensions-for-top-house-defense-panel/",
     "https://breakingdefense.com/2026/11/army-extends-data-operations-center-pilot-to-oct-2027/",
     "https://breakingdefense.com/2026/11/raytheon-taps-ursa-major-avio-usa-as-second-source-for-tomahawk-solid-rocket-motors/",
@@ -1851,6 +1847,10 @@
     "https://www.militarytimes.com/video/2026/12/29/trump-signs-sweeping-veterans-legislation-into-law-2/",
     "https://www.militarytimes.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
     "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
-    "https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/"
+    "https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/",
+    "https://www.militarytimes.com/news/2026/12/29/ousted-army-v-corps-commander-arrested-charged-with-dwi/",
+    "https://www.militarytimes.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+    "https://www.militarytimes.com/news/2026/12/29/unique-navy-warships-presence-around-cuba-highlights-its-value-to-the-fleet/",
+    "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/"
   ]
 }
