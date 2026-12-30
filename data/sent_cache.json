@@ -1,7 +1,5 @@
 {
   "Technology": [
-    "https://arstechnica.com/ai/2026/11/claudes-new-rules-against-game-cloning-wont-stop-the-ai-copying-boom/",
-    "https://arstechnica.com/space/2026/11/china-releases-timeline-for-lunar-landing-on-the-moon-targeting-before-2030/",
     "https://arstechnica.com/cars/2026/11/f1-in-mexico-city-we-have-a-new-world-champion/",
     "https://arstechnica.com/cars/2026/11/beyond-screens-mercedes-benzs-new-holographic-heads-up-display/",
     "https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/",
@@ -499,7 +497,9 @@
     "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
     "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
     "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-    "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+    "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+    "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+    "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
   ],
   "Science": [
     "https://www.nature.com/articles/d41586-026-03537-7",
@@ -1352,8 +1352,6 @@
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/11/new-leadership-new-tensions-for-top-house-defense-panel/",
-    "https://breakingdefense.com/2026/11/army-extends-data-operations-center-pilot-to-oct-2027/",
     "https://breakingdefense.com/2026/11/raytheon-taps-ursa-major-avio-usa-as-second-source-for-tomahawk-solid-rocket-motors/",
     "https://www.militarytimes.com/news/2026/11/19/the-us-paid-insurers-billions-to-cover-civilians-harmed-in-war-even-the-government-says-the-system-is-ripe-for-fraud/",
     "https://breakingdefense.com/2026/11/australia-receives-first-2-of-13-additional-seahawk-helicopters/",
@@ -1851,6 +1849,8 @@
     "https://www.militarytimes.com/news/2026/12/29/ousted-army-v-corps-commander-arrested-charged-with-dwi/",
     "https://www.militarytimes.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
     "https://www.militarytimes.com/news/2026/12/29/unique-navy-warships-presence-around-cuba-highlights-its-value-to-the-fleet/",
-    "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/"
+    "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/",
+    "https://www.militarytimes.com/news/pentagon-congress/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
+    "https://breakingdefense.com/2026/12/a-critical-year-for-air-force-pilot-training-2027-preview/"
   ]
 }
