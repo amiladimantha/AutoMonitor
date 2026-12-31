@@ -1349,14 +1349,10 @@
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "https://huggingface.co/blog/qwen4-harness-adapters",
     "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "https://huggingface.co/blog/agentic-resource-discovery"
   ],
   "Military & Defense": [
-    "https://breakingdefense.com/2026/11/one-data-foundation-and-many-application-layers-drive-the-armys-ngc2-transformation/",
-    "https://breakingdefense.com/2026/11/skylark-labs-demonstrates-humanoid-search-for-explosive-hazards/",
-    "https://www.militarytimes.com/news/2026/11/20/renowned-iraq-war-marine-under-federal-investigation/",
-    "https://www.militarytimes.com/news/your-military/2026/11/20/trump-dana-white-donate-500000-to-marine-corps-band-members/",
-    "https://www.militarytimes.com/news/pentagon-congress/2026/11/20/senator-moves-to-strip-controversial-cuts-from-sweeping-veterans-benefits-bill/",
     "https://breakingdefense.com/2026/11/air-force-issues-massive-16b-contract-for-engine-work-to-dozens-of-companies/",
     "https://breakingdefense.com/2026/11/senate-gearing-up-to-investigate-ukraines-access-to-starshield/",
     "https://breakingdefense.com/2026/11/canada-hasnt-seen-changes-to-defense-relationship-with-us-says-mcguinty/",
@@ -1851,6 +1847,11 @@
     "https://www.militarytimes.com/news/your-military/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
     "https://www.militarytimes.com/news/your-military/2026/12/31/some-civilians-contractors-to-lose-commissary-privileges-after-jan-1/",
     "https://www.militarytimes.com/news/pentagon-congress/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
-    "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/"
+    "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/",
+    "https://www.militarytimes.com/industry/techwatch/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+    "https://www.militarytimes.com/opinion/2026/12/31/resiliency-training-belongs-in-military-transition-programs/",
+    "https://www.militarytimes.com/news/your-military/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+    "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/",
+    "https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/"
   ]
 }
